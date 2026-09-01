@@ -1,0 +1,56 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1788275259.022176,
+    "seen": 1788276384.6371078,
+    "ast_hash": "dbe039a15c5c2eb60e34dccc1af0cbb5",
+    "semantic_hash": "dbe039a15c5c2eb60e34dccc1af0cbb5"
+  },
+  "agents/__init__.py": {
+    "mtime": 1776021319.1836197,
+    "seen": 1788276384.637111,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "agents/council_agents.py": {
+    "mtime": 1785201139.71494,
+    "seen": 1788276384.6371121,
+    "ast_hash": "63db922b8a26996fc99c4399f1d1339b",
+    "semantic_hash": "63db922b8a26996fc99c4399f1d1339b"
+  },
+  "agents/council_angents.py": {
+    "mtime": 1776021173.187205,
+    "seen": 1788276384.637114,
+    "ast_hash": "3b361569c511498d6a047979194d1ea7",
+    "semantic_hash": "3b361569c511498d6a047979194d1ea7"
+  },
+  "config/__init__.py": {
+    "mtime": 1776021366.693934,
+    "seen": 1788276384.6371148,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "config/ollama_llm.py": {
+    "mtime": 1776022432.721942,
+    "seen": 1788276384.637117,
+    "ast_hash": "034109a84678cced2d3c7aa9c35bf21e",
+    "semantic_hash": "034109a84678cced2d3c7aa9c35bf21e"
+  },
+  "council.py": {
+    "mtime": 1776020773.361608,
+    "seen": 1788276384.6371179,
+    "ast_hash": "2dd1ef9a7de08b648f0c08bc6c5b9cd4",
+    "semantic_hash": "2dd1ef9a7de08b648f0c08bc6c5b9cd4"
+  },
+  "tasks/__init__.py": {
+    "mtime": 1776021339.8469155,
+    "seen": 1788276384.637127,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "tasks/council_tasks.py": {
+    "mtime": 1785200990.5440245,
+    "seen": 1788276384.637129,
+    "ast_hash": "0d6b3cf5bbd3a817c08aca3c6caf49ce",
+    "semantic_hash": "0d6b3cf5bbd3a817c08aca3c6caf49ce"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "communities": {
+    "0": [
+      "agents_council_agents",
+      "agents_council_agents_create_council",
+      "council",
+      "council_run_council",
+      "tasks_council_tasks",
+      "tasks_council_tasks_create_tasks"
+    ],
+    "1": [
+      "agents_council_angents",
+      "agents_council_angents_create_council",
+      "agents_council_angents_create_tasks",
+      "config_ollama_llm",
+      "config_ollama_llm_get_llm"
+    ],
+    "2": [
+      "agents_init"
+    ],
+    "3": [
+      "config_init"
+    ],
+    "4": [
+      "tasks_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.6,
+    "1": 0.6,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0
+  },
+  "gods": [
+    {
+      "id": "agents_council_agents_create_council",
+      "label": "create_council()",
+      "degree": 3
+    },
+    {
+      "id": "council_run_council",
+      "label": "run_council()",
+      "degree": 3
+    },
+    {
+      "id": "tasks_council_tasks_create_tasks",
+      "label": "create_tasks()",
+      "degree": 3
+    },
+    {
+      "id": "config_ollama_llm_get_llm",
+      "label": "get_llm()",
+      "degree": 3
+    },
+    {
+      "id": "agents_council_angents_create_council",
+      "label": "create_council()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "run_council()",
+      "target": "create_council()",
+      "source_files": [
+        "council.py",
+        "agents/council_agents.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "run_council()",
+      "target": "create_tasks()",
+      "source_files": [
+        "council.py",
+        "tasks/council_tasks.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "create_council()",
+      "target": "get_llm()",
+      "source_files": [
+        "agents/council_angents.py",
+        "config/ollama_llm.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "no_signal",
+      "question": null,
+      "why": "Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges."
+    }
+  ]
+}
