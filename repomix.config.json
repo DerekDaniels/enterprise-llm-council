@@ -1,0 +1,9 @@
+{
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml"
+  },
+  "ignore": {
+    "customPatterns": ["venv/", "graphify-out/cache/", "*.save"]
+  }
+}
